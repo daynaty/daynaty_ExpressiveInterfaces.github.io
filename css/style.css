@@ -32,7 +32,7 @@ button{
     border: solid, black, 1px;
 }
 
-p{
+p {
     font-family: "Jost", sans-serif;
     margin: 10px;
 }
@@ -55,15 +55,19 @@ h2 {
 }
 
 .prehistoric {
-    background-image: url("images/Origins2.jpg");
+    background-image: url("/images/Origins1.jpg");
 }
 
 .ancient {
-    background-image: url("images/Origins3.jpg");
+    background-image: url("/images/Origins2.jpg");
+}
+
+.postclassical {
+    background-image: url("/images/Origins3.jpg");
 }
 
 .modern {
-    background-image: url("images/Origins1.jpg");
+    background-image: url("/images/Origins4.jpg");
 }
 
 .parallax {
@@ -155,4 +159,16 @@ h2 {
     justify-content: center;
     align-items: center;
     margin: 10px;
+}
+
+#naturePics {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+    margin: 10px;
+}
+
+img{
+    padding: 20px;
 }
