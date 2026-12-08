@@ -55,19 +55,19 @@ h2 {
 }
 
 .prehistoric {
-    background-image: url("images/Origins1.jpg");
+    background-image: url("/Origins1.jpg");
 }
 
 .ancient {
-    background-image: url("images/Origins2.jpg");
+    background-image: url("/Origins2.jpg");
 }
 
 .postclassical {
-    background-image: url("images/Origins3.jpg");
+    background-image: url("/Origins3.jpg");
 }
 
 .modern {
-    background-image: url("images/Origins4.jpg");
+    background-image: url("/Origins4.jpg");
 }
 
 .parallax {
