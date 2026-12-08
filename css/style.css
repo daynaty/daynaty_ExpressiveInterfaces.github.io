@@ -55,19 +55,19 @@ h2 {
 }
 
 .prehistoric {
-    background-image: url("/images/Origins1.jpg");
+    background-image: url("images/Origins1.jpg");
 }
 
 .ancient {
-    background-image: url("/images/Origins2.jpg");
+    background-image: url("images/Origins2.jpg");
 }
 
 .postclassical {
-    background-image: url("/images/Origins3.jpg");
+    background-image: url("images/Origins3.jpg");
 }
 
 .modern {
-    background-image: url("/images/Origins4.jpg");
+    background-image: url("images/Origins4.jpg");
 }
 
 .parallax {
@@ -108,7 +108,7 @@ h2 {
 
 .card {
   background-color: transparent;
-  width: 300px;
+  width: 400px;
   height: 300px;
   perspective: 1000px;
 }
@@ -171,4 +171,8 @@ h2 {
 
 img{
     padding: 20px;
+}
+
+li {
+    font-family: "Jost", sans-serif;
 }
